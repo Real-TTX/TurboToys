@@ -38,7 +38,7 @@ TurboToys ist ein **Spiel von [MatGame](https://github.com/Real-TTX/MatGame)** �
 
 | Weg | Adresse | Was |
 |---|---|---|
-| **MatGame** (alle Spiele) | `http://<server>:2770/turbotoys/` | das Image `ghcr.io/real-ttx/matgame` |
+| **MatGame** (alle Spiele) | [Öffentlich spielen](https://games.rltx.de/turbotoys/) oder `http://<server>:2770/turbotoys/` | das Image `ghcr.io/real-ttx/matgame` |
 | **TurboToys allein** | `http://<server>:2773/turbotoys/` | das Image `ghcr.io/real-ttx/turbotoys` (MatGame-Server nur mit TurboToys) – z. B. für die LAN-Party |
 | **Windows-App** | `TurboToys.exe` aus den Releases | online gegen einen Server oder **offline** gegen Bots |
 
