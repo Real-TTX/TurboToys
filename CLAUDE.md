@@ -27,7 +27,7 @@ Stack: .NET 10, Razor class library, SignalR, EF Core + PostgreSQL 17 (MatGame's
 - Previews without a server: `node scripts/serve.mjs 2779` → `/turbotoys/dev/world.html?layout=kidsroom&view=chase|top|orbit&at=0.3&speed=0&time=day|dusk|night` (orbit = a drone above the road; also served by the plugin: the admin's track preview links to it),
   `dev/cars.html`, `dev/sound-avatar.html`, `dev/cover.html`; `dev/race.html?layout=<key>&cars=5&view=chase|demo` = a bots-only race with per-car lap/path/looping stats
   (`?json=<layout file>` for editor experiments, world.html too; world.html `?track=<id>` shows a custom track via `api/tracks/{id}/design`).
-- Browser checks (Playwright with the installed Edge, `cd tools && npm install` once): `node tools/shot.mjs <url> <png>`, `node tools/play.mjs` (guest, menu,
+- Browser checks (Playwright's own headless shell, `cd tools && npm install` once): `node tools/shot.mjs <url> <png>`, `node tools/play.mjs` (guest, menu,
   garage, race), `node tools/race.mjs` (a whole race with the developer autopilot `localStorage turbotoys.autopilot = 1`), `node tools/admin.mjs <fresh server>`,
   `node tools/film.mjs <url> <prefix> [count] [everyMs]` (a series of screenshots + the page's #info text, e.g. of dev/race.html).
   `node tools/editor.mjs [base]` (guest, Streckenbau: plug pieces, close, save, 3D preview, test drive).
