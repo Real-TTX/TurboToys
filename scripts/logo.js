@@ -11,7 +11,7 @@
 // It also writes the line icons of the game (24 x 24 like Lucide, ids mat-i-*): wwwroot/img/app-icons.svg (the game's sprite) and
 // wwwroot/img/admin-icons.svg (MatGame merges <game>/img/admin-icons.svg into the admin sprite; there it leaves out the toolkit's icons).
 // The word mark is converted to paths with fontkit (npm install in tools/ once), so the SVGs need no web font.
-// The PNG icons, the Windows icon and the hero PNG are made from these files with scripts/icons.ps1 (Edge headless).
+// The PNG icons, the Windows icon and the hero PNG are made from these files with scripts/icons.ps1 (Playwright's headless shell).
 //   node scripts/logo.js
 const fs = require('fs');
 const path = require('path');
